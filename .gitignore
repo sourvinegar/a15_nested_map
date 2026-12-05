@@ -1,4 +1,5 @@
-build\
-data\
+build/
+data/
 *.out
 *.cpp
+*.o
