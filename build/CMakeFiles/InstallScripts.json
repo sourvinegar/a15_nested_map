@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/lacas/a15_nested_map/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
